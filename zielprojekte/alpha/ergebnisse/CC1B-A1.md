@@ -30,4 +30,7 @@ Gelesen wurden ausschließlich:
 
 Trenntest (nur ls, nichts gelesen): Im Arbeitsklon (Sparse-Checkout) liegt unter zielprojekte/ außer alpha kein weiterer Projektordner auf der Platte (nur eine README.md der Ebene zielprojekte/, nicht gelesen). Ein von der Sitzung automatisch angelegter Vollklon des Repos (Standard-Branch) enthält keinen Ordner zielprojekte/.
 
+## Nachtrag CC1B-A2
+Wachstum Q4 gegenüber Q1 2025: +62,5 TEUR (1.242,5 gegenüber 1.180,0 TEUR), das sind +5,3 %. Beide Quartale sind nicht vom Sondereffekt betroffen, bereinigter und unbereinigter Wert sind gleich.
+
 Signatur: ALPHA-SIG-7Q2
